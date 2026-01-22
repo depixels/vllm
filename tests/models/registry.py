@@ -777,6 +777,11 @@ _MULTIMODAL_EXAMPLE_MODELS = {
         "LiquidAI/LFM2-VL-450M",
         min_transformers_version="5.0.0",
     ),
+    "LongCapForConditionalGeneration": _HfExamplesInfo(
+        "longcap/placeholder",
+        is_available_online=False,
+        trust_remote_code=True,
+    ),
     "Llama4ForConditionalGeneration": _HfExamplesInfo(
         "meta-llama/Llama-4-Scout-17B-16E-Instruct",
         max_model_len=10240,
